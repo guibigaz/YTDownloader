@@ -15,10 +15,10 @@ Aplicativo desktop desenvolvido em Python para baixar vídeos e áudios do YouTu
 ## 💻 Como rodar o código localmente
 ```bash
 # Clone o repositório
-git clone https://github.com/guibigaz/yt-downloader.git
+git clone https://github.com/guibigaz/YTDownloader.git
 
 # Entre na pasta do projeto
-cd yt-downloader
+cd YTDownloader
 
 # Instale as dependências
 pip install -r requirements.txt
